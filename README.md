@@ -16,3 +16,5 @@ Interactive Power BI dashboard analyzing Netflix catalog trends, content distrib
 
 ## Author
 **Kattubadi Ameer**
+## Dashboard Preview
+![Netflix Dashboard](dashboard.png)
